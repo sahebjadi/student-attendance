@@ -1,2 +1,2 @@
 # student-attendance
-student attendance app
+student attendance app.
